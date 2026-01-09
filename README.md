@@ -1,1 +1,3 @@
-The purpose of this repository is to analyze Vex compeition data
+# VEX Competition Data Analysis
+
+Project for analyzing VEX competition data.

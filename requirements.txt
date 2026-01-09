@@ -1,0 +1,5 @@
+# Add Python dependencies here, one per line
+pandas
+numpy
+matplotlib
+seaborn
